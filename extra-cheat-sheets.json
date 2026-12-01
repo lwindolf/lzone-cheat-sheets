@@ -672,17 +672,17 @@
     "github": "mhadidg/software-architecture-books",
     "type": "Awesome",
     "category": "Architecture",
-    "stars": 11421,
-    "forks": 893,
-    "last_updated": "2026-11-01"
+    "stars": 11456,
+    "forks": 892,
+    "last_updated": "2026-12-01"
   },
   "Architecture Enterprise Patterns": {
     "github": "chanakaudaya/solution-architecture-patterns",
     "type": "Documentation",
     "category": "Architecture",
-    "stars": 3476,
-    "forks": 674,
-    "last_updated": "2026-11-01"
+    "stars": 3481,
+    "forks": 673,
+    "last_updated": "2026-12-01"
   },
   "Runbooks Prometheus Operator": {
     "github": "prometheus-operator/runbooks",
@@ -690,26 +690,26 @@
     "type": "Documentation",
     "category": "DevOps",
     "stars": 123,
-    "forks": 210,
-    "last_updated": "2026-11-01"
+    "forks": 212,
+    "last_updated": "2026-12-01"
   },
   "Runbooks Openshift": {
     "github": "openshift/runbooks",
     "filePattern": "^alerts/(.+)\\.md$",
     "type": "Runbook",
     "category": "DevOps",
-    "stars": 107,
-    "forks": 159,
-    "last_updated": "2026-11-01"
+    "stars": 108,
+    "forks": 161,
+    "last_updated": "2026-12-01"
   },
   "Runbooks Container Solutions": {
     "github": "ContainerSolutions/runbooks",
     "filePattern": "^content/posts/(.+)\\.md$",
     "type": "Runbook",
     "category": "DevOps",
-    "stars": 128,
+    "stars": 129,
     "forks": 48,
-    "last_updated": "2026-11-01"
+    "last_updated": "2026-12-01"
   },
   "Runbooks Example": {
     "github": "sstafford/ops_runbook",
@@ -717,7 +717,7 @@
     "category": "DevOps",
     "stars": 32,
     "forks": 43,
-    "last_updated": "2026-11-01"
+    "last_updated": "2026-12-01"
   },
   "Runbooks Concept": {
     "github": "iworkforthem/runbook",
@@ -733,16 +733,16 @@
     "category": "DevOps",
     "stars": 31,
     "forks": 14,
-    "last_updated": "2026-11-01"
+    "last_updated": "2026-12-01"
   },
   "AWS Serverless Workshop": {
     "github": "aws-samples/aws-serverless-workshops",
     "filePattern": "^(.+)\\.md$",
     "type": "Documentation",
     "category": "Cloud",
-    "stars": 4251,
-    "forks": 2592,
-    "last_updated": "2026-11-01"
+    "stars": 4250,
+    "forks": 2579,
+    "last_updated": "2026-12-01"
   },
   "AWS EKS Workshop": {
     "github": "aws-samples/eks-workshop-v2",
@@ -751,16 +751,16 @@
     "category": "Cloud",
     "stars": 631,
     "forks": 617,
-    "last_updated": "2026-11-01"
+    "last_updated": "2026-12-01"
   },
   "Runbooks AWS Incidents": {
     "github": "aws-samples/aws-incident-response-playbooks",
     "filePattern": "^playbooks/(.+)\\.md$",
     "type": "Runbook",
     "category": "Cloud",
-    "stars": 1117,
+    "stars": 1126,
     "forks": 233,
-    "last_updated": "2026-11-01"
+    "last_updated": "2026-12-01"
   },
   "Runbooks Security Incident": {
     "github": "redar0n/incident-runbook",
@@ -768,7 +768,7 @@
     "category": "Security",
     "stars": 52,
     "forks": 8,
-    "last_updated": "2026-11-01"
+    "last_updated": "2026-12-01"
   },
   "Runbooks Pentesting": {
     "github": "IlyasKadi/runbook",
@@ -776,70 +776,70 @@
     "category": "Security",
     "stars": 1,
     "forks": 3,
-    "last_updated": "2026-11-01"
+    "last_updated": "2026-12-01"
   },
   "OS Tutorial": {
     "github": "cfenollosa/os-tutorial",
     "filePattern": "^(.+)\\.md$",
     "type": "Documentation",
     "category": "Programming",
-    "stars": 30782,
-    "forks": 3551,
-    "last_updated": "2026-11-01"
+    "stars": 30839,
+    "forks": 3544,
+    "last_updated": "2026-12-01"
   },
   "Awesome Programming Projects": {
     "github": "practical-tutorials/project-based-learning",
     "filePattern": "^(README)\\.md$",
     "type": "Documentation",
     "category": "Programming",
-    "stars": 288691,
-    "forks": 36783,
-    "last_updated": "2026-11-01"
+    "stars": 290825,
+    "forks": 36894,
+    "last_updated": "2026-12-01"
   },
   "RabbitMQ Client Tutorials": {
     "github": "rabbitmq/rabbitmq-tutorials",
     "filePattern": "^(.+)\\.md$",
     "type": "Documentation",
     "category": "Programming",
-    "stars": 6902,
-    "forks": 3544,
-    "last_updated": "2026-11-01"
+    "stars": 6910,
+    "forks": 3539,
+    "last_updated": "2026-12-01"
   },
   "Documentation RabbitMQ": {
     "github": "rabbitmq/rabbitmq-website",
     "filePattern": "^site/(.+).md$",
     "type": "Documentation",
     "category": "DevOps",
-    "stars": 1256,
-    "forks": 828,
-    "last_updated": "2026-11-01"
+    "stars": 1263,
+    "forks": 830,
+    "last_updated": "2026-12-01"
   },
   "Java 8 Tutorial": {
     "github": "winterbe/java8-tutorial",
     "filePattern": "^(README)\\.md$",
     "type": "Documentation",
     "category": "Programming",
-    "stars": 16709,
-    "forks": 3972,
-    "last_updated": "2026-11-01"
+    "stars": 16692,
+    "forks": 3968,
+    "last_updated": "2026-12-01"
   },
   "Modern C++ Tutorial": {
     "github": "changkun/modern-cpp-tutorial",
     "filePattern": "^(.+)\\.md$",
     "type": "Documentation",
     "category": "Programming",
-    "stars": 25936,
-    "forks": 3113,
-    "last_updated": "2026-11-01"
+    "stars": 25982,
+    "forks": 3115,
+    "last_updated": "2026-12-01"
   },
   "Javascript Functional Programming": {
     "github": "MostlyAdequate/mostly-adequate-guide",
     "filePattern": "^(.+)\\.md$",
     "type": "Documentation",
     "category": "Programming",
-    "stars": 23816,
-    "forks": 1867,
-    "last_updated": "2026-11-01"
+    "stars": 23814,
+    "forks": 1863,
+    "last_updated": "2026-12-01"
   },
   "Javascript NPM with ES Modules": {
     "github": "transitive-bullshit/npm-es-modules",
