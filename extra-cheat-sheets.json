@@ -276,18 +276,18 @@
     "filePattern": "^en/(.+).markdown$",
     "category": "Development",
     "type": "Book",
-    "stars": 1486,
-    "forks": 339,
-    "last_updated": "2026-11-17"
+    "stars": 1487,
+    "forks": 335,
+    "last_updated": "2026-12-22"
   },
   "Little Redis Book": {
     "github": "karlseguin/the-little-redis-book",
     "filePattern": "^en/(.+)\\.md$",
     "category": "Development",
     "type": "Book",
-    "stars": 1464,
-    "forks": 485,
-    "last_updated": "2026-11-17"
+    "stars": 1463,
+    "forks": 484,
+    "last_updated": "2026-12-22"
   },
   "30s-of-code JS": {
     "github": "30-seconds/30-seconds-of-code",
@@ -332,7 +332,7 @@
     "category": "DevOps",
     "stars": 221,
     "forks": 295,
-    "last_updated": "2026-11-17"
+    "last_updated": "2026-12-22"
   },
   "Geo Data Science Book": {
     "github": "gdsbook/book",
@@ -341,78 +341,78 @@
     "type": "Book",
     "stars": 376,
     "forks": 106,
-    "last_updated": "2026-11-17"
+    "last_updated": "2026-12-22"
   },
   "Interview Questions: Android": {
     "github": "amitshekhariitbhu/android-interview-questions",
     "filePattern": "^(README)\\.md$",
     "category": "ML",
     "type": "Interview",
-    "stars": 12365,
-    "forks": 2380,
-    "last_updated": "2026-11-17"
+    "stars": 12367,
+    "forks": 2373,
+    "last_updated": "2026-12-22"
   },
   "Interview Questions: Data Science": {
     "github": "alexeygrigorev/data-science-interviews",
     "filePattern": "^(.+)\\.md$",
     "category": "ML",
     "type": "Interview",
-    "stars": 10235,
-    "forks": 2160,
-    "last_updated": "2026-11-17"
+    "stars": 10278,
+    "forks": 2162,
+    "last_updated": "2026-12-22"
   },
   "Interview Questions: Linux Sysadmin": {
     "github": "chassing/linux-sysadmin-interview-questions",
     "filePattern": "^(README)\\.md$",
     "category": "DevOps",
     "type": "Interview",
-    "stars": 5352,
+    "stars": 5356,
     "forks": 1215,
-    "last_updated": "2026-11-17"
+    "last_updated": "2026-12-22"
   },
   "Interview Questions: FAANG": {
     "github": "ombharatiya/FAANG-Coding-Interview-Questions",
     "filePattern": "^(.+)\\.md$",
     "category": "Development",
     "type": "Interview",
-    "stars": 6158,
-    "forks": 1459,
-    "last_updated": "2026-11-17"
+    "stars": 6229,
+    "forks": 1471,
+    "last_updated": "2026-12-22"
   },
   "Interview Questions: ML": {
     "github": "Sroy20/machine-learning-interview-questions",
     "filePattern": "^(.+)\\.md$",
     "category": "ML",
     "type": "Interview",
-    "stars": 1669,
-    "forks": 397,
-    "last_updated": "2026-11-17"
+    "stars": 1670,
+    "forks": 396,
+    "last_updated": "2026-12-22"
   },
   "Interview Questions: System Design": {
     "github": "shashank88/system_design",
     "filePattern": "^(.+)\\.md$",
     "category": "Architecture",
     "type": "Interview",
-    "stars": 9296,
-    "forks": 2487,
-    "last_updated": "2026-11-17"
+    "stars": 9299,
+    "forks": 2484,
+    "last_updated": "2026-12-22"
   },
   "Interview Questions: System Design and Architecture": {
     "github": "puncsky/system-design-and-architecture",
     "category": "Architecture",
     "type": "Interview",
-    "stars": 3633,
-    "forks": 693,
-    "last_updated": "2026-11-17"
+    "stars": 3671,
+    "forks": 701,
+    "last_updated": "2026-12-22"
   },
   "Interview Questions: Java": {
     "github": "in28minutes/interview-guide",
     "filePattern": "^(.+)\\.md$",
     "category": "Development",
     "type": "Interview",
-    "stars": 311,
-    "forks": 231,
-    "last_updated": "2026-11-17"
+    "stars": 310,
+    "forks": 229,
+    "last_updated": "2026-12-22"
   },
   "Meta Checklist": {
     "github": "huyingjie/Checklist-Checklist",
@@ -421,7 +421,7 @@
     "type": "Documentation",
     "stars": 2989,
     "forks": 138,
-    "last_updated": "2026-11-17"
+    "last_updated": "2026-12-22"
   },
   "Documentation Helm": {
     "github": "helm/helm-www",
@@ -604,34 +604,34 @@
     "filePattern": "^docs/(.+)\\.md$",
     "type": "Cheat Sheet",
     "category": "Security",
-    "stars": 1052,
-    "forks": 516,
-    "last_updated": "2026-11-17"
+    "stars": 1057,
+    "forks": 519,
+    "last_updated": "2026-12-22"
   },
   "Azure Powershell": {
     "github": "andreipintica/Azure-PowerShell-CheatSheet",
     "type": "Cheat Sheet",
     "category": "DevOps",
     "stars": 122,
-    "forks": 153,
-    "last_updated": "2026-11-17"
+    "forks": 152,
+    "last_updated": "2026-12-22"
   },
   "Awesome Azure Architecture": {
     "github": "lukemurraynz/awesome-azure-architecture",
     "type": "Awesome",
     "category": "Cloud",
-    "stars": 1737,
-    "forks": 359,
-    "last_updated": "2026-11-17"
+    "stars": 1739,
+    "forks": 367,
+    "last_updated": "2026-12-22"
   },
   "Azure Monitoring Baseline": {
     "github": "Azure/azure-monitor-baseline-alerts",
     "filePattern": "^docs/content/(.+)\\.md$",
     "type": "Documentation",
     "category": "Cloud",
-    "stars": 324,
-    "forks": 348,
-    "last_updated": "2026-11-17"
+    "stars": 327,
+    "forks": 350,
+    "last_updated": "2026-12-22"
   },
   "Azure Security": {
     "github": "MicrosoftDocs/security",
@@ -656,17 +656,17 @@
     "filePattern": "^reference/docs-conceptual/(.+)\\.md$",
     "type": "Documentation",
     "category": "DevOps",
-    "stars": 2579,
-    "forks": 1738,
-    "last_updated": "2026-11-17"
+    "stars": 2599,
+    "forks": 1743,
+    "last_updated": "2026-12-22"
   },
   "MS Virtualization": {
     "github": "MicrosoftDocs/Virtualization-Documentation",
     "type": "Documentation",
     "category": "DevOps",
     "stars": 1924,
-    "forks": 1502,
-    "last_updated": "2026-11-17"
+    "forks": 1494,
+    "last_updated": "2026-12-22"
   },
   "Architecture Books": {
     "github": "mhadidg/software-architecture-books",
